@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img">
+  <title>Archère</title>
+  <defs><clipPath id="rond"><circle cx="64" cy="64" r="64"/></clipPath></defs>
+  <g clip-path="url(#rond)">
+    <rect width="128" height="128" fill="#5e9a4f"/>
+    <circle cx="44" cy="36" r="56" fill="#6eaa5e"/>
+    <!-- Carquois -->
+    <g transform="rotate(-28 30 74)">
+      <rect x="24" y="50" width="13" height="44" rx="3" fill="#8d5a2b"/>
+      <path d="M26 50 L28 38 L30 50 Z M31 50 L33 36 L35 50 Z" fill="#f5f5f5"/>
+      <path d="M28 40 L28 50 M33 38 L33 50" stroke="#e53935" stroke-width="2"/>
+    </g>
+    <!-- Corps -->
+    <path d="M10 128 C14 98 36 88 64 88 C92 88 114 98 118 128 Z" fill="#2e7d32"/>
+    <path d="M28 96 L92 128" stroke="#6d4c41" stroke-width="7"/>
+    <rect x="56" y="74" width="16" height="16" fill="#8a5432"/>
+    <!-- Capuche -->
+    <path d="M34 72 C32 40 46 24 64 24 C82 24 96 40 94 72 C92 86 82 96 64 98 C46 96 36 86 34 72 Z" fill="#388e3c"/>
+    <ellipse cx="64" cy="62" rx="22" ry="25" fill="#1b5e20"/>
+    <!-- Visage -->
+    <ellipse cx="64" cy="63" rx="19" ry="22" fill="#a0643c"/>
+    <path d="M45 56 C47 43 55 38 64 38 C73 38 81 43 83 56 C77 49 70 47 64 51 C58 47 51 49 45 56 Z" fill="#2b1b12"/>
+    <path d="M52 58 Q56 55.5 60 58 M68 58 Q72 55.5 76 58" stroke="#2b1b12" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="56" cy="63" r="2.5" fill="#1a1a1a"/>
+    <circle cx="72" cy="63" r="2.5" fill="#1a1a1a"/>
+    <path d="M59 74 Q64 78 69 74" stroke="#5d2e17" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

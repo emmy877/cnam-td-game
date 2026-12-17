@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img">
+  <title>Druide</title>
+  <defs><clipPath id="rond"><circle cx="64" cy="64" r="64"/></clipPath></defs>
+  <g clip-path="url(#rond)">
+    <rect width="128" height="128" fill="#6f8f4e"/>
+    <circle cx="44" cy="36" r="56" fill="#7da05b"/>
+    <!-- Cheveux longs (derrière) -->
+    <path d="M40 62 C38 42 48 32 64 32 C80 32 90 42 88 62 L92 104 H36 Z" fill="#6d4c2f"/>
+    <!-- Robe -->
+    <path d="M10 128 C14 98 36 88 64 88 C92 88 114 98 118 128 Z" fill="#5d7c3a"/>
+    <path d="M52 90 C56 100 72 100 76 90" stroke="#3e5a24" stroke-width="3" fill="none"/>
+    <path d="M64 104 C58 100 58 92 64 88 C70 92 70 100 64 104 Z" fill="#9ccc65"/>
+    <rect x="56" y="74" width="16" height="16" fill="#e3ad6a"/>
+    <!-- Visage -->
+    <ellipse cx="64" cy="62" rx="18" ry="21" fill="#f1c27d"/>
+    <path d="M47 56 C50 46 57 43 64 43 C71 43 78 46 81 56 C76 51 70 50 64 52 C58 50 52 51 47 56 Z" fill="#6d4c2f"/>
+    <circle cx="57" cy="62" r="2.3" fill="#1a1a1a"/>
+    <circle cx="71" cy="62" r="2.3" fill="#1a1a1a"/>
+    <g fill="#c98b4a"><circle cx="53" cy="68" r="1"/><circle cx="56" cy="70" r="1"/><circle cx="75" cy="68" r="1"/><circle cx="72" cy="70" r="1"/></g>
+    <path d="M59 73 Q64 77 69 73" stroke="#7a4a20" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Bois de cerf -->
+    <g stroke="#7b5a3a" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M50 42 L41 22 M45 32 L34 28 M42 25 L45 13"/>
+      <path d="M78 42 L87 22 M83 32 L94 28 M86 25 L83 13"/>
+    </g>
+    <!-- Couronne de feuilles -->
+    <g>
+      <ellipse cx="46" cy="44" rx="6" ry="3.5" transform="rotate(-30 46 44)" fill="#8bc34a"/>
+      <ellipse cx="55" cy="40" rx="6" ry="3.5" transform="rotate(-12 55 40)" fill="#558b2f"/>
+      <ellipse cx="64" cy="39" rx="6" ry="3.5" fill="#8bc34a"/>
+      <ellipse cx="73" cy="40" rx="6" ry="3.5" transform="rotate(12 73 40)" fill="#558b2f"/>
+      <ellipse cx="82" cy="44" rx="6" ry="3.5" transform="rotate(30 82 44)" fill="#8bc34a"/>
+      <circle cx="64" cy="39" r="2" fill="#e57373"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img">
+  <title>Barbare</title>
+  <defs><clipPath id="rond"><circle cx="64" cy="64" r="64"/></clipPath></defs>
+  <g clip-path="url(#rond)">
+    <rect width="128" height="128" fill="#c0562a"/>
+    <circle cx="44" cy="36" r="56" fill="#cf6636"/>
+    <!-- Épaules et fourrure -->
+    <path d="M10 128 C14 98 36 88 64 88 C92 88 114 98 118 128 Z" fill="#d39a62"/>
+    <path d="M12 112 C18 96 30 92 40 94 C44 88 52 90 54 96 C50 104 40 106 30 106 C24 110 18 114 12 112 Z" fill="#6d4c41"/>
+    <path d="M116 112 C110 96 98 92 88 94 C84 88 76 90 74 96 C78 104 88 106 98 106 C104 110 110 114 116 112 Z" fill="#6d4c41"/>
+    <!-- Cheveux -->
+    <path d="M36 70 C30 50 38 30 64 28 C90 30 98 50 92 70 C96 86 88 96 82 100 H46 C40 96 32 86 36 70 Z" fill="#b5471b"/>
+    <rect x="56" y="76" width="16" height="14" fill="#c48a52"/>
+    <!-- Visage -->
+    <ellipse cx="64" cy="63" rx="18" ry="21" fill="#e0ac69"/>
+    <path d="M51 57 L60 59 M77 57 L68 59" stroke="#7a2e0e" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="57" cy="63" r="2.4" fill="#1a1a1a"/>
+    <circle cx="71" cy="63" r="2.4" fill="#1a1a1a"/>
+    <!-- Barbe -->
+    <path d="M46 66 C46 88 54 99 64 101 C74 99 82 88 82 66 C78 74 72 77 64 77 C56 77 50 74 46 66 Z" fill="#b5471b"/>
+    <path d="M58 82 Q64 85 70 82" stroke="#5a1f08" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Casque à cornes -->
+    <path d="M44 46 C30 44 23 32 25 19 C31 30 38 35 48 37 Z" fill="#f5ecd7" stroke="#cdbb9c" stroke-width="1.5"/>
+    <path d="M84 46 C98 44 105 32 103 19 C97 30 90 35 80 37 Z" fill="#f5ecd7" stroke="#cdbb9c" stroke-width="1.5"/>
+    <path d="M42 52 C42 36 52 30 64 30 C76 30 86 36 86 52 Z" fill="#8d6e63"/>
+    <rect x="40" y="47" width="48" height="8" rx="4" fill="#5d4037"/>
+    <g fill="#bcaaa4"><circle cx="48" cy="51" r="1.6"/><circle cx="64" cy="51" r="1.6"/><circle cx="80" cy="51" r="1.6"/></g>
+  </g>
+</svg>

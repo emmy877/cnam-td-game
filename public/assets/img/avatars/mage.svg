@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img">
+  <title>Mage</title>
+  <defs><clipPath id="rond"><circle cx="64" cy="64" r="64"/></clipPath></defs>
+  <g clip-path="url(#rond)">
+    <rect width="128" height="128" fill="#3f3680"/>
+    <circle cx="44" cy="36" r="56" fill="#4b4192"/>
+    <!-- Robe -->
+    <path d="M10 128 C14 98 36 88 64 88 C92 88 114 98 118 128 Z" fill="#6a3fb5"/>
+    <path d="M46 90 L64 118 L82 90" stroke="#ffca28" stroke-width="4" fill="none"/>
+    <!-- Visage -->
+    <ellipse cx="64" cy="62" rx="18" ry="20" fill="#f2d0b1"/>
+    <!-- Barbe et moustache -->
+    <path d="M46 64 C46 96 56 110 64 116 C72 110 82 96 82 64 C77 75 71 78 64 78 C57 78 51 75 46 64 Z" fill="#eceff1"/>
+    <path d="M52 72 C56 67 62 69 64 71 C66 69 72 67 76 72 C72 76 66 74 64 73 C62 74 56 76 52 72 Z" fill="#cfd8dc"/>
+    <path d="M51 55 Q56 51 61 55 M67 55 Q72 51 77 55" stroke="#eceff1" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <circle cx="56" cy="61" r="2.3" fill="#1a1a1a"/>
+    <circle cx="72" cy="61" r="2.3" fill="#1a1a1a"/>
+    <!-- Chapeau -->
+    <path d="M40 48 C46 33 56 13 76 4 C71 15 76 31 88 48 Z" fill="#512da8"/>
+    <path d="M26 50 C40 43 52 42 64 42 C76 42 88 43 102 50 C92 57 36 57 26 50 Z" fill="#311b92"/>
+    <path d="M40 46 C52 43 76 43 88 46 L88 49 C76 46 52 46 40 49 Z" fill="#ffca28"/>
+    <g fill="#ffd54f">
+      <path d="M60 30 L61.5 26 L63 30 L67 31.5 L63 33 L61.5 37 L60 33 L56 31.5 Z"/>
+      <path d="M71 17 L72 14.5 L73 17 L75.5 18 L73 19 L72 21.5 L71 19 L68.5 18 Z"/>
+      <circle cx="74" cy="36" r="1.6"/>
+    </g>
+  </g>
+</svg>

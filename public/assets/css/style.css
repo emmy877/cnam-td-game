@@ -1,0 +1,359 @@
+/* =============================================================
+   Arène CNAM — feuille de style (FOURNIE)
+   ============================================================= */
+
+:root {
+    --fond: #f4f1ea;
+    --carte: #ffffff;
+    --texte: #2b2620;
+    --texte-doux: #6f665b;
+    --bordure: #e2dccf;
+    --primaire: #8a3b12;
+    --primaire-fonce: #6b2c0c;
+    --secondaire: #2f6f5e;
+    --danger: #b3261e;
+    --succes: #2e7d32;
+    --info: #1f5f99;
+    --pv: #3fa34d;
+    --pv-bas: #d9822b;
+    --pv-critique: #c62828;
+    --rayon: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    line-height: 1.5;
+}
+
+a { color: var(--primaire); }
+
+/* ---------- En-tête / pied ---------- */
+.entete {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 24px;
+    background: var(--texte);
+}
+.logo { color: #fff; font-weight: 700; font-size: 1.25rem; text-decoration: none; }
+.menu { display: flex; flex-wrap: wrap; gap: 16px; }
+.menu a { color: #e9e2d4; text-decoration: none; }
+.menu a:hover { color: #fff; text-decoration: underline; }
+.menu-deconnexion { opacity: .75; }
+
+.contenu { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+.pied { text-align: center; color: var(--texte-doux); font-size: .85rem; padding: 24px 16px; }
+
+/* ---------- Cartes / mise en page ---------- */
+.carte {
+    background: var(--carte);
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon);
+    padding: 20px 24px;
+    margin-bottom: 20px;
+}
+.carte-etroite { max-width: 480px; margin-left: auto; margin-right: auto; }
+.colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+h1 { margin-top: 0; font-size: 1.6rem; }
+h2 { font-size: 1.2rem; }
+.sous-titre { color: var(--texte-doux); margin-top: -8px; }
+.vide { color: var(--texte-doux); font-style: italic; }
+.lien-secondaire { text-align: center; color: var(--texte-doux); }
+
+/* ---------- Messages ---------- */
+.alerte { padding: 12px 16px; border-radius: var(--rayon); margin-bottom: 16px; border-left: 4px solid; }
+.alerte ul { margin: 0; padding-left: 18px; }
+.alerte-erreur { background: #fdecea; border-color: var(--danger); color: #7a1c16; }
+.alerte-succes { background: #e8f5e9; border-color: var(--succes); color: #1b5e20; }
+.alerte-info { background: #e8f1fa; border-color: var(--info); color: #16466f; }
+
+/* ---------- Formulaires ---------- */
+.formulaire { display: flex; flex-direction: column; gap: 8px; }
+.formulaire fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.formulaire fieldset:disabled { opacity: .55; }
+.formulaire label { font-weight: 600; }
+.formulaire input[type="text"],
+.formulaire input[type="password"],
+.formulaire input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+.grille-stats { display: grid; grid-template-columns: 1fr 100px; gap: 10px 16px; align-items: center; margin: 8px 0 12px; }
+.compteur { margin: 8px 0 0; }
+.compteur.erreur strong { color: var(--danger); }
+.compteur.ok strong { color: var(--succes); }
+
+.choix {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-weight: 400 !important;
+}
+.choix:has(input:checked) { border-color: var(--primaire); background: #fbf3ee; }
+.choix-nom { font-weight: 600; }
+.choix-bonus { margin-left: auto; color: var(--texte-doux); font-size: .9rem; }
+
+.aide { margin-top: 20px; font-size: .9rem; color: var(--texte-doux); }
+.aide h2 { font-size: 1rem; margin-bottom: 4px; }
+
+/* ---------- Boutons ---------- */
+.bouton {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--primaire);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+.bouton:hover { background: var(--primaire-fonce); }
+.bouton:disabled { background: #b9b1a5; cursor: not-allowed; }
+.bouton-secondaire { background: var(--secondaire); }
+.bouton-secondaire:hover { background: #245748; }
+.bouton-danger { background: var(--danger); }
+.bouton-danger:hover { background: #8e1d17; }
+.bouton-petit { padding: 6px 12px; font-size: .9rem; }
+
+/* ---------- Tableaux ---------- */
+.tableau { width: 100%; border-collapse: collapse; }
+.tableau th, .tableau td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--bordure); }
+.tableau th { font-size: .85rem; color: var(--texte-doux); text-transform: uppercase; letter-spacing: .03em; }
+.tableau form { margin: 0; }
+.tableau-stats td:not(:first-child), .tableau-stats th:not(:first-child) { text-align: center; }
+.resume-combat { display: flex; flex-wrap: wrap; gap: 8px 20px; list-style: none; padding: 0; }
+
+.badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--bordure);
+    color: var(--texte-doux);
+    font-size: .8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.badge-actif { background: var(--primaire); color: #fff; }
+
+/* ---------- Combat ---------- */
+.arene { display: grid; grid-template-columns: 1fr auto 1fr; gap: 20px; align-items: center; }
+.combattant { text-align: center; }
+.combattant h2 { margin-bottom: 8px; }
+.versus { font-size: 1.6rem; font-weight: 800; color: var(--texte-doux); }
+.barre-pv { height: 18px; background: #ece6da; border-radius: 999px; overflow: hidden; }
+.barre-pv-remplie { height: 100%; background: var(--pv); transition: width .4s ease, background-color .4s; }
+.barre-pv-remplie.bas { background: var(--pv-bas); }
+.barre-pv-remplie.critique { background: var(--pv-critique); }
+
+.indicateur-tour { text-align: center; font-size: 1.15rem; font-weight: 700; margin: 20px 0; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 20px; }
+.actions-groupe { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 8px; border: 1px dashed var(--bordure); border-radius: var(--rayon); }
+.bouton-competence { background: #6a3d9a; }
+.bouton-competence:hover { background: #4f2c74; }
+.recharge { font-weight: 400; opacity: .85; }
+
+/* Compétence et états (parade, poison, combo…) sous chaque avatar */
+.competence-info { margin: 4px 0; color: #6a3d9a; font-weight: 700; font-size: .9rem; cursor: help; }
+.etats { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; min-height: 26px; margin: 6px 0 0; padding: 0; }
+.etats li { padding: 2px 10px; border-radius: 999px; background: #f1ebe0; border: 1px solid var(--bordure); font-size: .8rem; }
+
+.regles { margin: 0 0 20px; font-size: .9rem; color: var(--texte-doux); }
+.regles summary { cursor: pointer; font-weight: 600; }
+
+/* Bandeau des événements d'arène */
+.banniere-evenement {
+    text-align: center;
+    font-weight: 800;
+    padding: 10px 16px;
+    margin: 0 0 16px;
+    border-radius: var(--rayon);
+    background: #fff4d6;
+    border: 2px solid #f0b429;
+    color: #6b4a00;
+}
+.anim-banniere { animation: banniere .5s ease-out; }
+@keyframes banniere {
+    0%   { opacity: 0; transform: scale(.85); }
+    60%  { opacity: 1; transform: scale(1.05); }
+    100% { transform: none; }
+}
+.resultat {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 16px;
+    margin: 16px 0;
+    background: #fbf3ee;
+    border-radius: var(--rayon);
+}
+.resultat .bouton { display: block; width: fit-content; margin: 12px auto 0; font-size: 1rem; }
+
+.journal { list-style: none; padding: 0; margin: 0; max-height: 320px; overflow-y: auto; }
+.journal li { padding: 8px 0; border-bottom: 1px dashed var(--bordure); }
+.journal-tour { display: inline-block; min-width: 64px; color: var(--texte-doux); font-size: .85rem; }
+
+/* ---------- Avatars ---------- */
+.avatar { display: block; border-radius: 50%; background: var(--bordure); }
+.avatar-petit { width: 36px; height: 36px; }
+.avatar-moyen { width: 96px; height: 96px; }
+.avatar-grand { width: 128px; height: 128px; margin: 0 auto 12px; }
+.nom-avec-avatar { display: flex; align-items: center; gap: 10px; }
+.fiche-entete { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+.fiche-entete h1 { margin: 0; }
+.fiche-entete .sous-titre { margin: 4px 0 0; }
+
+/* Choix de l'avatar (formulaire du personnage) */
+.choix-avatars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 16px; }
+.etiquette { font-weight: 600; margin: 0 0 6px; }
+.choix-avatar { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 6px; border: 2px solid var(--bordure); border-radius: var(--rayon); cursor: pointer; font-size: .9rem; }
+.choix-avatar input { position: absolute; opacity: 0; pointer-events: none; }
+.choix-avatar img { width: 72px; height: 72px; border-radius: 50%; transition: transform .15s; }
+.choix-avatar:hover img { transform: scale(1.06); }
+.choix-avatar:has(input:checked) { border-color: var(--primaire); background: #fbf3ee; font-weight: 700; }
+.choix-avatar:has(input:focus-visible) { outline: 3px solid var(--info); outline-offset: 2px; }
+.choix-avatar-competence { font-size: .75rem; font-weight: 400; color: #6a3d9a; }
+
+/* ---------- Animations des avatars en combat ----------
+   Les classes anim-* sont ajoutées par combat.js à chaque nouvelle action.
+   --dx / --dy : direction vers l'adversaire (le joueur est à gauche, l'adversaire à droite). */
+.scene-avatar { position: relative; display: inline-block; }
+#avatar-joueur { --dx: 90px; --dy: 0px; }
+#avatar-adversaire { --dx: -90px; --dy: 0px; }
+
+.anim-attaque { animation: attaque .55s ease-in-out; }
+.anim-touche { animation: touche .5s ease-in-out; }
+.anim-esquive { animation: esquive .55s ease-in-out; }
+.anim-soin { animation: soin .9s ease-in-out; }
+.anim-abandon { animation: abandon .8s ease-in forwards; }
+.anim-attaque-forte { animation: attaque-forte .7s ease-in-out; }
+.anim-garde { animation: garde .7s ease-in-out; }
+.anim-bouclier { animation: bouclier .9s ease-in-out; }
+.anim-bloque { animation: bloque .45s ease-in-out; }
+.anim-poison { animation: poison .9s ease-in-out; }
+.anim-secousse { animation: secousse .4s ease-in-out; }
+
+@keyframes attaque {
+    0%   { transform: none; }
+    30%  { transform: translate(calc(var(--dx) * -0.2), calc(var(--dy) * -0.2)) rotate(-6deg); }
+    55%  { transform: translate(var(--dx), var(--dy)) scale(1.1); }
+    100% { transform: none; }
+}
+@keyframes touche {
+    0%, 100% { transform: none; filter: none; }
+    15%  { transform: translateX(-9px) rotate(-4deg); filter: drop-shadow(0 0 12px #e53935) brightness(1.2); }
+    35%  { transform: translateX(8px) rotate(3deg); }
+    55%  { transform: translateX(-6px); filter: drop-shadow(0 0 8px #e53935); }
+    75%  { transform: translateX(4px); }
+}
+@keyframes esquive {
+    0%, 100% { transform: none; opacity: 1; }
+    40%  { transform: translate(calc(var(--dx) * -0.5), -14px) rotate(-10deg); opacity: .45; }
+}
+@keyframes soin {
+    0%, 100% { transform: none; filter: none; }
+    40%  { transform: scale(1.08); filter: drop-shadow(0 0 16px #66bb6a) brightness(1.1); }
+}
+@keyframes attaque-forte {
+    0%   { transform: none; }
+    35%  { transform: translate(calc(var(--dx) * -0.35), calc(var(--dy) * -0.35)) rotate(-12deg) scale(1.05); }
+    60%  { transform: translate(var(--dx), var(--dy)) scale(1.25); filter: drop-shadow(0 0 14px #ff7043); }
+    100% { transform: none; }
+}
+@keyframes garde {
+    0%, 100% { transform: none; filter: none; }
+    50% { transform: translate(calc(var(--dx) * -0.15), calc(var(--dy) * -0.15)) scale(.94); filter: drop-shadow(0 0 14px #1f5f99); }
+}
+@keyframes bouclier {
+    0%, 100% { transform: none; filter: none; }
+    40% { transform: scale(1.1); filter: drop-shadow(0 0 18px #ffca28) brightness(1.15); }
+}
+@keyframes bloque {
+    0%, 100% { transform: none; }
+    40% { transform: translate(calc(var(--dx) * -0.1), calc(var(--dy) * -0.1)); filter: drop-shadow(0 0 12px #ffca28); }
+}
+@keyframes poison {
+    0%, 100% { transform: none; filter: none; }
+    30%, 70% { transform: translateY(3px) scale(.97); filter: drop-shadow(0 0 14px #7cb342) hue-rotate(60deg); }
+}
+@keyframes secousse {
+    0%, 100% { transform: none; }
+    20% { transform: translate(-6px, 2px); }
+    40% { transform: translate(6px, -2px); }
+    60% { transform: translate(-4px, 1px); }
+    80% { transform: translate(3px, 0); }
+}
+@keyframes abandon {
+    to { transform: rotate(-12deg) translateY(8px); filter: grayscale(1); opacity: .6; }
+}
+
+/* Fin du combat */
+.vainqueur { animation: victoire 1s ease-in-out 2; filter: drop-shadow(0 0 14px #ffca28); }
+.vaincu { filter: grayscale(1); opacity: .55; transform: rotate(-12deg) translateY(8px); transition: all .6s; }
+@keyframes victoire {
+    0%, 100% { transform: none; }
+    30% { transform: translateY(-18px) scale(1.05); }
+    50% { transform: none; }
+    70% { transform: translateY(-8px); }
+}
+
+/* Texte qui s'envole au-dessus de l'avatar : « -9 », « +10 », « Esquive ! » */
+.bulle {
+    position: absolute;
+    left: 50%;
+    top: 10px;
+    transform: translateX(-50%);
+    font-weight: 800;
+    font-size: 1.5rem;
+    white-space: nowrap;
+    pointer-events: none;
+    text-shadow: 0 1px 0 #fff, 0 0 6px #fff;
+    animation: bulle 1.3s ease-out forwards;
+}
+.bulle-degats { color: var(--pv-critique); }
+.bulle-soin { color: var(--succes); }
+.bulle-esquive { color: var(--info); font-size: 1.2rem; }
+.bulle-abandon { color: var(--texte-doux); font-size: 1.1rem; }
+.bulle-critique { color: #e65100; font-size: 1.8rem; }
+.bulle-poison { color: #558b2f; }
+.bulle-info { color: #6a3d9a; font-size: 1rem; top: -18px; }
+@keyframes bulle {
+    0%   { opacity: 0; transform: translate(-50%, 10px) scale(.8); }
+    20%  { opacity: 1; transform: translate(-50%, -6px) scale(1.15); }
+    100% { opacity: 0; transform: translate(-50%, -48px) scale(1); }
+}
+
+/* Pas d'animation de mouvement si l'utilisateur l'a désactivé dans son système */
+@media (prefers-reduced-motion: reduce) {
+    .anim-attaque, .anim-touche, .anim-esquive, .anim-soin, .vainqueur,
+    .anim-attaque-forte, .anim-garde, .anim-bouclier, .anim-bloque, .anim-poison, .anim-secousse, .anim-banniere { animation: none; }
+    .anim-abandon { animation-duration: .01s; }
+    .bulle { animation-name: bulle-fondu; }
+    @keyframes bulle-fondu { 0%, 70% { opacity: 1; } 100% { opacity: 0; } }
+}
+
+@media (max-width: 600px) {
+    .arene { grid-template-columns: 1fr; }
+    /* Les combattants sont l'un au-dessus de l'autre : on attaque vers le bas / le haut */
+    #avatar-joueur { --dx: 0px; --dy: 40px; }
+    #avatar-adversaire { --dx: 0px; --dy: -40px; }
+    .choix-avatars { grid-template-columns: repeat(2, 1fr); }
+    .tableau { font-size: .9rem; }
+    .tableau th, .tableau td { padding: 6px; }
+}

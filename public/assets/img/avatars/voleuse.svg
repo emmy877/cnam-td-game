@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img">
+  <title>Voleuse</title>
+  <defs><clipPath id="rond"><circle cx="64" cy="64" r="64"/></clipPath></defs>
+  <g clip-path="url(#rond)">
+    <rect width="128" height="128" fill="#3d4f58"/>
+    <circle cx="44" cy="36" r="56" fill="#4a5d67"/>
+    <!-- Poignée de dague -->
+    <g transform="rotate(35 96 86)">
+      <rect x="93" y="64" width="6" height="20" rx="2" fill="#5d4037"/>
+      <rect x="88" y="83" width="16" height="4" rx="2" fill="#b0bec5"/>
+    </g>
+    <!-- Cape -->
+    <path d="M10 128 C14 98 36 88 64 88 C92 88 114 98 118 128 Z" fill="#263238"/>
+    <path d="M34 100 L64 112 L94 100" stroke="#455a64" stroke-width="4" fill="none"/>
+    <rect x="56" y="74" width="16" height="16" fill="#6e4520"/>
+    <!-- Capuche -->
+    <path d="M34 72 C32 40 46 24 64 24 C82 24 96 40 94 72 C92 86 82 96 64 98 C46 96 36 86 34 72 Z" fill="#212b31"/>
+    <ellipse cx="64" cy="62" rx="22" ry="25" fill="#11181c"/>
+    <!-- Visage -->
+    <ellipse cx="64" cy="63" rx="19" ry="22" fill="#8d5524"/>
+    <path d="M46 54 C50 44 58 40 64 40 C70 40 78 44 82 54 C76 49 70 48 64 50 C58 48 52 49 46 54 Z" fill="#1a1a1a"/>
+    <path d="M51 56 L60 57 M77 56 L68 57" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="56" cy="61" rx="4.5" ry="2.8" fill="#fafafa"/>
+    <ellipse cx="72" cy="61" rx="4.5" ry="2.8" fill="#fafafa"/>
+    <circle cx="56.5" cy="61" r="2" fill="#3e2723"/>
+    <circle cx="72.5" cy="61" r="2" fill="#3e2723"/>
+    <!-- Masque -->
+    <path d="M44 65 C52 69 76 69 84 65 C83 79 75 89 64 91 C53 89 45 79 44 65 Z" fill="#102027"/>
+    <path d="M50 72 C58 74 70 74 78 72" stroke="#263238" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>

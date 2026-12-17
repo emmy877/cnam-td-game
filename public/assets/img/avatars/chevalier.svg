@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img">
+  <title>Chevalier</title>
+  <defs><clipPath id="rond"><circle cx="64" cy="64" r="64"/></clipPath></defs>
+  <g clip-path="url(#rond)">
+    <rect width="128" height="128" fill="#3b6ea5"/>
+    <circle cx="44" cy="36" r="56" fill="#4a7fb8"/>
+    <!-- Corps et épaulières -->
+    <path d="M10 128 C14 98 36 88 64 88 C92 88 114 98 118 128 Z" fill="#5f6d7b"/>
+    <ellipse cx="28" cy="102" rx="21" ry="13" fill="#a3b1be"/>
+    <ellipse cx="100" cy="102" rx="21" ry="13" fill="#a3b1be"/>
+    <path d="M55 100 H73 V108 C73 116 64 121 64 121 C64 121 55 116 55 108 Z" fill="#d32f2f"/>
+    <rect x="54" y="76" width="20" height="14" fill="#47525e"/>
+    <!-- Plumet -->
+    <path d="M62 31 C55 15 68 4 88 8 C81 12 77 19 75 31 Z" fill="#d32f2f"/>
+    <path d="M66 28 C63 17 71 10 82 10 C76 14 73 20 72 28 Z" fill="#ef5350"/>
+    <!-- Casque -->
+    <path d="M38 64 C38 38 50 28 64 28 C78 28 90 38 90 64 V82 C90 87 86 90 81 90 H47 C42 90 38 87 38 82 Z" fill="#c2ccd6" stroke="#7b8794" stroke-width="2"/>
+    <path d="M64 29 V54" stroke="#9aa8b6" stroke-width="4" stroke-linecap="round"/>
+    <rect x="44" y="55" width="40" height="8" rx="4" fill="#1d2630"/>
+    <circle cx="55" cy="59" r="1.8" fill="#ffd54f"/>
+    <circle cx="73" cy="59" r="1.8" fill="#ffd54f"/>
+    <rect x="61.5" y="62" width="5" height="19" rx="2.5" fill="#9aa8b6"/>
+    <g fill="#7b8794">
+      <circle cx="51" cy="73" r="1.6"/><circle cx="55" cy="78" r="1.6"/>
+      <circle cx="77" cy="73" r="1.6"/><circle cx="73" cy="78" r="1.6"/>
+    </g>
+  </g>
+</svg>
