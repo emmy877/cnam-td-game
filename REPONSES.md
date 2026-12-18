@@ -1,8 +1,10 @@
 # Rendu du TD
 
 **Nom / Prénom :**
+JALLET Emmy
 
 **Lien du dépôt Git :**
+https://github.com/emmy877/cnam-td-game
 
 > Vérifiez que votre enseignant a bien accès au dépôt.
 

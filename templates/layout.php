@@ -20,7 +20,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?php /* TODO (étape 1) : remplacer "Accueil" par le titre de la page : e($titre) */ ?>
-    <title>Accueil — Arène CNAM</title>
+    <title><?= e($titre) ?> — Arène CNAM</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -45,7 +45,8 @@
     <div class="alerte alerte-succes">Exemple : votre personnage a bien été enregistré.</div>
 
     <?php /* TODO (étape 1) : afficher ici le contenu de la page : echo $contenu;
-             (sans e() : c'est du HTML déjà préparé par la vue) */ ?>
+             (sans e() : c'est du HTML déjà préparé par la vue) */ 
+             echo $contenu;?>
 </main>
 
 <footer class="pied">

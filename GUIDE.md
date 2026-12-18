@@ -33,17 +33,17 @@ Cochez les cases au fur et à mesure (`[ ]` → `[x]`) : vous saurez toujours o�
 
 ### Installation
 
-- [ ] XAMPP (ou WAMP, MAMP) est installé, **Apache** et **MySQL** sont démarrés.
-- [ ] Le projet est dans `htdocs` (voir le [README](README.md)).
-- [ ] La base est créée : `sql/schema.sql` importé dans phpMyAdmin. Vous voyez les 5 tables
+- [x] XAMPP (ou WAMP, MAMP) est installé, **Apache** et **MySQL** sont démarrés.
+- [x] Le projet est dans `htdocs` (voir le [README](README.md)).
+- [x] La base est créée : `sql/schema.sql` importé dans phpMyAdmin. Vous voyez les 5 tables
       (`utilisateur`, `equipement`, `personnage`, `combat`, `action_combat`) et 8 lignes dans `equipement`.
-- [ ] `config/config.php` correspond à votre installation (avec XAMPP, rien à changer).
-- [ ] <http://localhost/cnam-td-game/> s'ouvre. Une erreur PHP à ce moment-là est **normale** : rien n'est encore écrit.
+- [x] `config/config.php` correspond à votre installation (avec XAMPP, rien à changer).
+- [x] <http://localhost/cnam-td-game/> s'ouvre. Une erreur PHP à ce moment-là est **normale** : rien n'est encore écrit.
 
 ### Git
 
-- [ ] Dépôt créé, premier commit « Sujet de départ » fait, dépôt poussé sur GitHub ou GitLab.
-- [ ] Le lien du dépôt est noté dans `REPONSES.md`.
+- [x] Dépôt créé, premier commit « Sujet de départ » fait, dépôt poussé sur GitHub ou GitLab.
+- [x] Le lien du dépôt est noté dans `REPONSES.md`.
 
 > À la fin de **chaque** étape : `git add .` puis `git commit -m "Étape N : ..."` puis `git push`.
 > L'historique fait partie de la note, et c'est votre sauvegarde si votre ordinateur vous lâche.
@@ -92,22 +92,22 @@ L'IA peut se tromper : ce sont **les tests dans le navigateur** qui disent si un
 
 ### À faire, dans cet ordre
 
-- [ ] `src/bootstrap.php` : session, config, puis la fonction `chargerClasse()` (l'**autoload**).
-- [ ] `src/Manager/Database.php` : la connexion PDO.
-- [ ] `src/Controller/AbstractController.php` :
-  - [ ] `__construct()` : les 3 managers manquants ;
-  - [ ] `render()` ;
-  - [ ] `rediriger()`.
-- [ ] `src/Controller/ErreurController.php`.
-- [ ] `public/index.php` : lire `$_GET['page']`, et le `default` du `switch`.
+- [x] `src/bootstrap.php` : session, config, puis la fonction `chargerClasse()` (l'**autoload**).
+- [x] `src/Manager/Database.php` : la connexion PDO.
+- [x] `src/Controller/AbstractController.php` :
+  - [x] `__construct()` : les 3 managers manquants ;
+  - [x] `render()` ;
+  - [x] `rediriger()`.
+- [x] `src/Controller/ErreurController.php`.
+- [x] `public/index.php` : lire `$_GET['page']`, et le `default` du `switch`.
       Ajoutez aussi **tous les `case`** de la liste : les contrôleurs existent déjà, ce sont leurs méthodes qui sont vides.
-- [ ] `templates/layout.php` : le titre (`$titre`) et le contenu (`echo $contenu`). Les autres `TODO` du layout sont pour plus tard.
+- [x] `templates/layout.php` : le titre (`$titre`) et le contenu (`echo $contenu`). Les autres `TODO` du layout sont pour plus tard.
 - [ ] `templates/erreur/404.php` : vérifiez qu'il n'y a rien à compléter.
 
 ### Tester
 
-- [ ] <http://localhost/cnam-td-game/public/index.php?page=nimporte> affiche « Page introuvable » avec l'en-tête et le pied de page.
-- [ ] L'onglet du navigateur affiche « Page introuvable — Arène CNAM ».
+- [x] <http://localhost/cnam-td-game/public/index.php?page=nimporte> affiche « Page introuvable » avec l'en-tête et le pied de page.
+- [x] L'onglet du navigateur affiche « Page introuvable — Arène CNAM ».
 
 > **Normal à ce stade** : la page d'accueil (`index.php` sans paramètre) est blanche, et le menu
 > ainsi que le message vert « Exemple : … » s'affichent partout. Vous les traiterez aux étapes 2 et 4.

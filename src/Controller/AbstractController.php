@@ -37,6 +37,9 @@ abstract class AbstractController
         //   - $this->equipementManager : new EquipementManager($pdo)
         //   - $this->personnageManager : new PersonnageManager($pdo, $this->equipementManager)
         //   - $this->combatManager     : new CombatManager($pdo, $this->personnageManager)
+        $this->equipementManager = new EquipementManager($pdo);
+        $this->personnageManager = new PersonnageManager($pdo, $this->equipementManager);
+        $this->combatManager = new CombatManager($pdo, $this->personnageManager);
     }
 
     // ---------------------------------------------------------------
@@ -71,14 +74,19 @@ abstract class AbstractController
         // TODO 1 : appeler extract($donnees);
         //          extract() crée une variable pour chaque clé du tableau :
         //          ['titre' => 'Accueil'] devient $titre = 'Accueil'
+        extract($donnees);
 
         // TODO 2 : « capturer » le HTML de la vue au lieu de l'afficher tout de suite :
         //          ob_start();
         //          require __DIR__ . '/../../templates/' . $vue . '.php';
         //          $contenu = ob_get_clean();
+        ob_start();
+        require __DIR__ . '/../../templates/' . $vue . '.php';
+        $contenu = ob_get_clean();
 
         // TODO 3 : afficher le layout, qui affichera $contenu au bon endroit :
         //          require __DIR__ . '/../../templates/layout.php';
+        require __DIR__ . '/../../templates/layout.php';
     }
 
     /**
@@ -89,7 +97,9 @@ abstract class AbstractController
     protected function rediriger(string $url): void
     {
         // TODO 1 : envoyer l'en-tête de redirection :  header('Location: ' . $url);
+        header('Location: ' . $url);
         // TODO 2 : arrêter le script :  exit;
+        exit;
     }
 
     /**

@@ -20,6 +20,9 @@ require __DIR__ . '/../src/bootstrap.php';
 $page = 'accueil';
 
 // TODO : si $_GET['page'] existe (fonction isset), mettre sa valeur dans $page
+if (isset($_GET['page'])) {
+    $page = $_GET['page'];
+}
 
 
 switch ($page) {
@@ -43,8 +46,55 @@ switch ($page) {
     //   'action'        CombatController        action()
     //   'etat_combat'   CombatController        etat()
 
+    case 'inscription':
+        $controleur = new SecuriteController();
+        $controleur->inscription();
+        break;
+    
+    case 'connexion':
+        $controleur = new SecuriteController();
+        $controleur->connexion();
+        break;
+    
+    case 'deconnexion':
+        $controleur = new SecuriteController();
+        $controleur->deconnexion();
+        break;
+    
+    case 'personnage':
+        $controleur = new PersonnageController();
+        $controleur->formulaire();
+        break;
+
+    case 'equipement':
+        $controleur = new EquipementController();
+        $controleur->index();
+        break;
+
+    case 'defier':
+        $controleur = new CombatController();
+        $controleur->defier();
+        break;
+
+    case 'combat':  
+        $controleur = new CombatController();
+        $controleur->afficher();
+        break;
+
+    case 'action':
+        $controleur = new CombatController();
+        $controleur->action();
+        break;
+
+    case 'etat_combat':
+        $controleur = new CombatController();
+        $controleur->etat();
+        break;
+
     default:
         // Page inconnue
         // TODO : créer un ErreurController et appeler sa méthode pageIntrouvable()
+        $controleur = new ErreurController();
+        $controleur->pageIntrouvable();
         break;
 }

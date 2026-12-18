@@ -12,13 +12,13 @@
 //    la mélanger avec celle de vos autres projets sur http://localhost (fourni).
 session_name('cnam_td_game');
 // TODO : appeler la fonction session_start()
-
+session_start();
 
 // 2. Charger la configuration (identifiants de la base de données).
 // TODO : faire un require du fichier config/config.php
 //        Astuce : __DIR__ contient le chemin du dossier de CE fichier (src/),
 //        donc le fichier de config est : __DIR__ . '/../config/config.php'
-
+require __DIR__ . '/../config/config.php';
 
 /**
  * 3. Chargement automatique des classes.
@@ -37,6 +37,13 @@ function chargerClasse(string $nomClasse): void
     // TODO : pour chaque dossier du tableau $dossiers (boucle foreach) :
     //   - construire le chemin du fichier :  __DIR__ . '/' . $dossier . '/' . $nomClasse . '.php'
     //   - si ce fichier existe (fonction file_exists) : faire un require du fichier, puis return
+    foreach ($dossiers as $dossier) {
+        $cheminFichier = __DIR__ . '/' . $dossier . '/' . $nomClasse . '.php';
+        if (file_exists($cheminFichier)) {
+            require $cheminFichier;
+            return;
+        }
+    }
 }
 
 // On dit à PHP d'utiliser notre fonction quand il cherche une classe

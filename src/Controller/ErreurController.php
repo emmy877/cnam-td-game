@@ -14,8 +14,10 @@ class ErreurController extends AbstractController
     public function pageIntrouvable(): void
     {
         // TODO 1 : indiquer au navigateur que la page n'existe pas :  http_response_code(404);
+        http_response_code(404);
 
         // TODO 2 : afficher la vue 'erreur/404' avec le titre 'Page introuvable' :
         //          $this->render('erreur/404', ['titre' => 'Page introuvable']);
+        $this->render('erreur/404', ['titre' => 'Page introuvable']);
     }
 }
