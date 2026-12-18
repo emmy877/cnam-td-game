@@ -13,8 +13,12 @@
  *         <?php foreach ($erreurs as $erreur): ?> ... <?php endforeach; ?>
  */
 ?>
-<div class="alerte alerte-erreur">
-    <ul>
-        <li>Exemple : le pseudo doit contenir entre 3 et 20 caractères.</li>
-    </ul>
-</div>
+<?php if (count($erreurs) > 0): ?>
+    <div class="alerte alerte-erreur">
+        <ul>
+            <?php foreach ($erreurs as $erreur): ?>
+                <li><?php echo e($erreur); ?></li>
+            <?php endforeach; ?>
+        </ul>
+    </div>
+<?php endif; ?>

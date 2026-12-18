@@ -18,7 +18,7 @@
     <form method="post" action="index.php?page=inscription" class="formulaire">
         <label for="pseudo">Pseudo</label>
         <?php /* TODO : pré-remplir value avec le pseudo déjà tapé : e($pseudo) */ ?>
-        <input type="text" id="pseudo" name="pseudo" value="" minlength="3" maxlength="20" required>
+        <input type="text" id="pseudo" name="pseudo" value="<?php echo e($pseudo); ?>" minlength="3" maxlength="20" required>
 
         <label for="mot_de_passe">Mot de passe <small>(8 caractères minimum)</small></label>
         <input type="password" id="mot_de_passe" name="mot_de_passe" minlength="8" required>

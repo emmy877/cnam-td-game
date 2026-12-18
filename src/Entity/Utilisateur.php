@@ -42,6 +42,7 @@ class Utilisateur
     public function getPseudo(): string
     {
         // TODO : sur le modèle de getId()
+        return $this->pseudo;
     }
 
     /**
@@ -50,5 +51,6 @@ class Utilisateur
     public function verifierMotDePasse(string $motDePasseSaisi): bool
     {
         // TODO : renvoyer le résultat de password_verify($motDePasseSaisi, $this->motDePasse)
+        return password_verify($motDePasseSaisi, $this->motDePasse);
     }
 }

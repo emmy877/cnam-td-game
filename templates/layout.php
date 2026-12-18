@@ -29,12 +29,14 @@
 
     <?php /* TODO (étape 2) : n'afficher ce menu (<nav>) que si un joueur est connecté.
              Mettre  if ($connecte):  avant le <nav>, et  endif;  après. */ ?>
-    <nav class="menu">
-        <a href="index.php?page=accueil">Accueil</a>
-        <a href="index.php?page=personnage">Mon personnage</a>
-        <a href="index.php?page=equipement">Équipement</a>
-        <a href="index.php?page=deconnexion" class="menu-deconnexion">Déconnexion</a>
-    </nav>
+    <?php if ($connecte): ?>
+        <nav class="menu">
+            <a href="index.php?page=accueil">Accueil</a>
+            <a href="index.php?page=personnage">Mon personnage</a>
+            <a href="index.php?page=equipement">Équipement</a>
+            <a href="index.php?page=deconnexion" class="menu-deconnexion">Déconnexion</a>
+        </nav>
+    <?php endif; ?>
 </header>
 
 <main class="contenu">
@@ -42,7 +44,11 @@
              - la classe CSS dépend du type : "alerte-" suivi de $message['type'] (succes ou erreur)
              - le texte est dans $message['texte']
              Exemple de résultat attendu : */ ?>
-    <div class="alerte alerte-succes">Exemple : votre personnage a bien été enregistré.</div>
+    <?php if ($message !== null): ?>
+        <div class="alerte alerte-<?php echo e($message['type']); ?>">
+            <?php echo e($message['texte']); ?>
+        </div>
+    <?php endif; ?>
 
     <?php /* TODO (étape 1) : afficher ici le contenu de la page : echo $contenu;
              (sans e() : c'est du HTML déjà préparé par la vue) */ 

@@ -127,6 +127,7 @@ abstract class AbstractController
     protected function ajouterMessage(string $type, string $texte): void
     {
         // TODO : enregistrer dans $_SESSION['message'] le tableau ['type' => $type, 'texte' => $texte]
+        $_SESSION['message'] = ['type' => $type, 'texte' => $texte];
     }
 
     /**
@@ -135,12 +136,19 @@ abstract class AbstractController
     protected function recupererMessage(): ?array
     {
         // Tant que l'étape 2 n'est pas faite, il n'y a jamais de message :
-        return null;
+        //return null;
 
         // TODO (étape 2) : supprimer le « return null; » ci-dessus, puis :
         //   - si $_SESSION['message'] n'existe pas (isset) : renvoyer null
         //   - sinon : le mettre dans une variable $message, le supprimer avec unset($_SESSION['message']),
         //     puis renvoyer $message
+        if (!isset($_SESSION['message'])) {
+            return null;
+        } else {
+            $message = $_SESSION['message'];
+            unset($_SESSION['message']);
+            return $message;
+        }
     }
 
     // ---------------------------------------------------------------
@@ -156,6 +164,11 @@ abstract class AbstractController
         // TODO :
         //   - si $_SESSION['utilisateur_id'] n'existe pas : renvoyer null
         //   - sinon : renvoyer $this->utilisateurManager->trouverParId($_SESSION['utilisateur_id'])
+        if (!isset($_SESSION['utilisateur_id'])) {
+            return null;
+        } else {
+            return $this->utilisateurManager->trouverParId($_SESSION['utilisateur_id']);
+        }
     }
 
     /**

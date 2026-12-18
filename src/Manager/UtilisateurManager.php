@@ -47,6 +47,13 @@ class UtilisateurManager
     {
         // TODO : comme trouverParId(), avec la requête :
         //        SELECT * FROM utilisateur WHERE pseudo = :pseudo
+        $requete = $this->pdo->prepare('SELECT * FROM utilisateur WHERE pseudo = :pseudo');
+        $requete->execute(['pseudo' => $pseudo]);
+        $ligne = $requete->fetch();
+        if ($ligne === false) {
+            return null;
+        }
+        return $this->creerObjet($ligne);
     }
 
     /**
@@ -56,9 +63,14 @@ class UtilisateurManager
     {
         // TODO 1 : préparer la requête :
         //          INSERT INTO utilisateur (pseudo, mot_de_passe) VALUES (:pseudo, :mot_de_passe)
+        $requete = $this->pdo->prepare('INSERT INTO utilisateur (pseudo, mot_de_passe) VALUES (:pseudo, :mot_de_passe)');
         // TODO 2 : l'exécuter avec :
         //          'pseudo'       => $pseudo
         //          'mot_de_passe' => password_hash($motDePasse, PASSWORD_DEFAULT)
+        $requete->execute([
+            'pseudo' => $pseudo,
+            'mot_de_passe' => password_hash($motDePasse, PASSWORD_DEFAULT)
+        ]);
     }
 
     /**

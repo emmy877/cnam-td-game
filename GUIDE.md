@@ -102,7 +102,7 @@ L'IA peut se tromper : ce sont **les tests dans le navigateur** qui disent si un
 - [x] `public/index.php` : lire `$_GET['page']`, et le `default` du `switch`.
       Ajoutez aussi **tous les `case`** de la liste : les contrôleurs existent déjà, ce sont leurs méthodes qui sont vides.
 - [x] `templates/layout.php` : le titre (`$titre`) et le contenu (`echo $contenu`). Les autres `TODO` du layout sont pour plus tard.
-- [ ] `templates/erreur/404.php` : vérifiez qu'il n'y a rien à compléter.
+- [x] `templates/erreur/404.php` : vérifiez qu'il n'y a rien à compléter.
 
 ### Tester
 
@@ -133,31 +133,31 @@ L'IA peut se tromper : ce sont **les tests dans le navigateur** qui disent si un
 
 ### À faire, dans cet ordre
 
-- [ ] `src/Entity/Utilisateur.php` : `getPseudo()` et `verifierMotDePasse()`.
-- [ ] `src/Manager/UtilisateurManager.php` : `trouverParPseudo()`, puis `creer()`.
+- [x] `src/Entity/Utilisateur.php` : `getPseudo()` et `verifierMotDePasse()`.
+- [x] `src/Manager/UtilisateurManager.php` : `trouverParPseudo()`, puis `creer()`.
       Relisez `trouverParId()` : c'est le modèle de toutes les requêtes du projet.
-- [ ] `src/Controller/AbstractController.php` : `ajouterMessage()`, `recupererMessage()` (pensez à supprimer le `return null;`),
+- [x] `src/Controller/AbstractController.php` : `ajouterMessage()`, `recupererMessage()` (pensez à supprimer le `return null;`),
       `getUtilisateurConnecte()`.
-- [ ] `templates/partials/erreurs.php` : la liste des erreurs.
-- [ ] `src/Controller/SecuriteController.php` :
-  - [ ] `inscription()` : c'est l'**exemple** de traitement de formulaire, lisez-le attentivement avant de compléter ;
-  - [ ] `connexion()` ;
-  - [ ] `deconnexion()`.
-- [ ] `templates/securite/inscription.php` et `connexion.php` : pré-remplir le pseudo.
-- [ ] `templates/layout.php` : le menu seulement si `$connecte`, et le vrai message flash.
+- [x] `templates/partials/erreurs.php` : la liste des erreurs.
+- [x] `src/Controller/SecuriteController.php` :
+  - [x] `inscription()` : c'est l'**exemple** de traitement de formulaire, lisez-le attentivement avant de compléter ;
+  - [x] `connexion()` ;
+  - [x] `deconnexion()`.
+- [x] `templates/securite/inscription.php` et `connexion.php` : pré-remplir le pseudo.
+- [x] `templates/layout.php` : le menu seulement si `$connecte`, et le vrai message flash.
 
 ### Tester
 
-- [ ] `index.php?page=inscription` : un pseudo de 2 lettres → message d'erreur, et le pseudo reste dans le champ.
-- [ ] Mot de passe de moins de 8 caractères → erreur. Confirmation différente → erreur.
-- [ ] Inscription correcte → redirection vers la connexion, avec le message vert « Compte créé ! ».
-- [ ] Dans phpMyAdmin, table `utilisateur` : le mot de passe commence par `$2y$` (il est **haché**).
-- [ ] Même pseudo une deuxième fois → « Ce pseudo est déjà utilisé. »
-- [ ] Connexion avec un mauvais mot de passe → « Pseudo ou mot de passe incorrect. »
-- [ ] Après l'inscription, rechargez la page de connexion : le message vert a disparu (il ne s'affiche qu'**une fois**).
-- [ ] Connexion correcte → redirection vers l'accueil (page encore **blanche**, c'est normal jusqu'à l'étape 4).
-- [ ] Une fois connecté, `index.php?page=nimporte` affiche le **menu** ; déconnecté, il n'apparaît pas.
-- [ ] `index.php?page=deconnexion` → retour à la connexion, le menu a disparu.
+- [x] `index.php?page=inscription` : un pseudo de 2 lettres → message d'erreur, et le pseudo reste dans le champ.
+- [x] Mot de passe de moins de 8 caractères → erreur. Confirmation différente → erreur.
+- [x] Inscription correcte → redirection vers la connexion, avec le message vert « Compte créé ! ».
+- [x] Dans phpMyAdmin, table `utilisateur` : le mot de passe commence par `$2y$` (il est **haché**).
+- [x] Même pseudo une deuxième fois → « Ce pseudo est déjà utilisé. »
+- [x] Connexion avec un mauvais mot de passe → « Pseudo ou mot de passe incorrect. »
+- [x] Après l'inscription, rechargez la page de connexion : le message vert a disparu (il ne s'affiche qu'**une fois**).
+- [x] Connexion correcte → redirection vers l'accueil (page encore **blanche**, c'est normal jusqu'à l'étape 4).
+- [x] Une fois connecté, `index.php?page=nimporte` affiche le **menu** ; déconnecté, il n'apparaît pas.
+- [x] `index.php?page=deconnexion` → retour à la connexion, le menu a disparu.
 
 > Créez dès maintenant **deux comptes** (par exemple `alice` et `bruno`) : il en faudra deux pour combattre.
 

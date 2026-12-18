@@ -18,7 +18,7 @@
     <form method="post" action="index.php?page=connexion" class="formulaire">
         <label for="pseudo">Pseudo</label>
         <?php /* TODO : pré-remplir value avec le pseudo déjà tapé : e($pseudo) */ ?>
-        <input type="text" id="pseudo" name="pseudo" value="" required>
+        <input type="text" id="pseudo" name="pseudo" value="<?php echo e($pseudo); ?>" required>
 
         <label for="mot_de_passe">Mot de passe</label>
         <input type="password" id="mot_de_passe" name="mot_de_passe" required>
